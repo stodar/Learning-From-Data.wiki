@@ -1,0 +1,3 @@
+Support Vector Machine (SVM) is a model that is used for classification. The concept is similar to that of the perceptron learning algorithm(PLA); we find a hyperplane which acts as a decision boundary between various classes).
+
+I have implemented hard-margin SVM, soft-margin SVM and it's comparison with perceptron learning algorithm [in my Colab notebook](https://github.com/1siddhi7/Learning-From-Data/blob/master/SVM.ipynb).
